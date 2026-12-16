@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>AirType</title>
         <item>
-            <title>1.1.12</title>
-            <pubDate>Wed, 16 Dec 2026 18:47:41 +0800</pubDate>
-            <sparkle:version>1.1.12</sparkle:version>
-            <sparkle:shortVersionString>1.1.12</sparkle:shortVersionString>
+            <title>1.1.13</title>
+            <pubDate>Wed, 16 Dec 2026 22:00:49 +0800</pubDate>
+            <sparkle:version>1.1.13</sparkle:version>
+            <sparkle:shortVersionString>1.1.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/samyipsh-420/AirType/releases/download/v1.1.12/AirType-1.1.12-arm64.zip" length="30641422" type="application/octet-stream" sparkle:edSignature="OOv68S6nP/f9XkZIVTL9M2WvvQrFEQi8t9sroWsNzx5mPGXMUZH0DX2Jgld1Kj8oc0hzqZ8uj6JuJXwyystIDw=="></enclosure>
+            <enclosure url="https://github.com/samyipsh-420/AirType/releases/download/v1.1.13/AirType-1.1.13-arm64.zip" length="30650156" type="application/octet-stream" sparkle:edSignature="EYQhzv4QjHorkdTo+fQsERm8RlpyQu2tz+xJg0DB1kmrr7XNXEBnnYszulSzzLUMAYg8pWTvRWCqPJYcugYrCg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: EZiAT5yGAC3D+j6hAkDMn0EUc53JDwEkVwhJMcuOboU2U9KjYgs4VrdteO2uaT68N8F+J8C4F0MgA30aLsbBBw==
+edSignature: E7SEhAjRDcvcLuYCba148k1Pi4sm5tqpTSjf3nvPpFScPr7QDH8CMQT+wdMaHPfo/KN+WwcWKNVfPasBSU9HBQ==
 length: 1137
 -->
